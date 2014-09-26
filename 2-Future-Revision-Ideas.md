@@ -1,3 +1,5 @@
+Need a set up a medication task to get the drug data in correctly
+
 Implement auto-sort gate functions using EIDs
 
 Expand LambTracker to handle genetic calculations specifically:
