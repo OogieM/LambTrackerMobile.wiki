@@ -9,3 +9,5 @@ Proposed matings fo sheep
 BLUP?
 
 Handle multiple readers and handhelds? How to reconcile database changes?
+
+What abotu using Android in Chrome browser instead of building a full desktop application? 
