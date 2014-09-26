@@ -4,7 +4,7 @@ BUG Should disable update database button if no sheep ID is present
 
 BUG Pressing back from sheep management when scan is enabled but no sheep selected crashes LambTracker
 
-BUG Doesn't always clear alert text when pressing clear button before going to a new sheep
+BUG Doesn't always clear alert text when pressing clear button before going to a new sheep perhaps related to focus issues?
 
 FEATURE Add most recent weight to display screen?
 
