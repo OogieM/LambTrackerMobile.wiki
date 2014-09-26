@@ -10,3 +10,6 @@ FEATURE Add most recent weight to display screen?
 
 PONDERINGS Should a course of drugs in the sheep drug table be 1 medication record or 1 record for each dose?
 
+FEATURE Add shearing task that will capture shearing behavior and fleece notes?
+
+FEATURE Scrapie program reports? (Probably a desktop function)
