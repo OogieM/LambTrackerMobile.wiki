@@ -7,4 +7,6 @@ SQL Wildcards
  % = <n> characters
 _ = 1 character
 
-PONDERING Decide which to use
+PONDERING Decide which style of wildcards to use
+
+PONDERING Should look up sheep stay limited to only alive current sheep or allow looking up sheep that are gone? Maybe as a preference? Would need major rewrite to handle that I think. 
