@@ -8,3 +8,4 @@ Wards Cluster Analysis by Relationship at a point in time for a population
 Proposed matings fo sheep
 BLUP?
 
+Handle multiple readers and handhelds? How to reconcile database changes?
