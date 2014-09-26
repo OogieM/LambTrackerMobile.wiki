@@ -1,0 +1,1 @@
+BUG Crashes when select ok on alert. Need to get demo database running with sample EID tags to test/debug.
