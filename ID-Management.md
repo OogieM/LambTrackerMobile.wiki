@@ -1,1 +1,1 @@
-Placeholder for issues with the ID Management Activity
+BUG Should not be able to enter in any duplicate EID tags, currently not checking at all
