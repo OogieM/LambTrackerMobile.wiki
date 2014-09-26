@@ -8,3 +8,5 @@ BUG Doesn't always clear alert text when pressing clear button before going to a
 
 FEATURE Add most recent weight to display screen?
 
+PONDERINGS Should a course of drugs in the sheep drug table be 1 medication record or 1 record for each dose?
+
