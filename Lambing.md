@@ -24,8 +24,6 @@ BUG Cannot handle grafted lambs or save data on bottle lambs not reared on the e
 
 INCOMPLETE Codon 136 and 154 data collection not implemented
 
-INCOMPLETE Need to add a weaning task? Or perhaps put in Sheep Management….
-
 FEATURE Add the lambing notes input
 
 FEATURE Add probable sire of the lambs when look up a ewe before selecting add a lamb
