@@ -1,1 +1,1 @@
-Placeholder for issues with the Manage Sheep Database Activity
+FEATURE Add both a demo database and blank database to assets so people can start from scratch if they want or test with demo sheep. 
