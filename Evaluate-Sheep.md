@@ -1,1 +1,1 @@
-Still have bug crashes when go into this activity and out again with back button without searching for a sheep first. Not consistently repeatable. Appears to be related to bluetooth stuff but not sure. 
+BUG Still crashes when go into this activity and out again with back button without searching for a sheep first. Not consistently repeatable. Appears to be related to bluetooth stuff but not sure. 
