@@ -14,5 +14,5 @@ POSSIBILITY Setting to allow or not adding a sheep from ID Management screen? Mi
 
 General guidelines:
 
-If the setting will be nedded on the desktop then store it in the database
+If the setting will be needed on the desktop then store it in the database
 If the setting is only on the handheld the store in shared prefs
