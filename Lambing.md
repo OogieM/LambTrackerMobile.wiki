@@ -28,4 +28,4 @@ INCOMPLETE Codon 136 and 154 data collection not implemented
 
 FEATURE Add the lambing notes input
 
-FEATURE Add probable sire of the lambs when look up a ewe before selecting add a lamb
+Added _FEATURE Add probable sire of the lambs when look up a ewe before selecting add a lamb_ Do this based on average gestation period for sheep. Added that as a preference to set up for future enhancements for other species. 
