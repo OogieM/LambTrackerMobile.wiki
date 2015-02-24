@@ -1,4 +1,4 @@
-Fixed 11/28/14 _BUG Cannot enter in a drug off date. Needed for CIDR removal times before end of November for AI experiment._
+Fixed 28 November 2014 _BUG Cannot enter in a drug off date. Needed for CIDR removal times before end of November for AI experiment._
 
 BUG Should disable update database button if no sheep ID is present
 
