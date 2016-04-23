@@ -2,7 +2,7 @@ Fixed 28 November 2014 _BUG Cannot enter in a drug off date. Needed for CIDR rem
 
 BUG Should disable update database button if no sheep ID is present
 
-BUG Pressing back from sheep management when scan is enabled but no sheep selected crashes LambTracker
+BUG Pressing back from sheep management when scan is enabled but no sheep selected crashes LambTracker and I have no idea why.
 
 BUG Doesn't always clear alert text when pressing clear button before going to a new sheep perhaps related to focus issues?
 
