@@ -1,3 +1,5 @@
+BUG Rear type being calculated by number lambs born causing problems when the twin is a stillborn. 
+
 BUG EID not properly being flagged as official ID if it starts with a US Country Code
 
 BUG Can't look up a sheep if there is no breeding record that is potentially active so can't handle oops lambs or looking up the ewe record before she is due.
